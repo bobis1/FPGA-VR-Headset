@@ -632,13 +632,17 @@
         "uuid": "4ae78d3c-23c0-4208-b306-e60ff58302cf"
       }
     ],
-    "used_designators": "",
+    "used_designators": "SW8-11,DS3,#PWR47-53",
     "variants": []
   },
   "sheets": [
     [
       "4ae78d3c-23c0-4208-b306-e60ff58302cf",
       "Root"
+    ],
+    [
+      "32459782-d3f2-4d30-938b-822f298db7f6",
+      "Draft 0.1 page 2"
     ]
   ],
   "text_variables": {},

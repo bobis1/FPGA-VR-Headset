@@ -69,3 +69,12 @@ https://lapse.hackclub.com/timelapse/8gPLSjVFVQNA
 https://lapse.hackclub.com/timelapse/nOFOjftZjut-
 
 **Total Time spend: 0.75**
+
+# Dec 19: Finishing Schematic.
+
+I worked on finishing up the schematic. As far as I know there is no more work to be done on the schematic by itself. I have it set up so I can use Adafruit SHARP displays ![SHARPDisplay](JournalPictures/12.19.png), ![SHARPDisplay](JournalPictures/12.191.png) instead of the original rounded displays. I also added a symbol for a normal Raspberry pi pico along with a Tang Nano 20K. I just want to make sure tht this idea can still kinda work even if using the integrated MCU and the FPGA doesn't work out.  ![SHARPDisplay](JournalPictures/12.192.png). Next I am going to work on the PCB itself. I do not know if I can get this to work with 2 layers. I think the firmware is set enough so that with what I have right now I can move on the pcb design.
+
+**Total Time spent: 1.23**
+
+Recording Links:
+https://lapse.hackclub.com/timelapse/icLGiHcEFqh7
